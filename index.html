@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TO-DO-APP</title>
+    <link rel="stylesheet" href="styyle.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="parent_to_box">
+      <h2>MY TO-DO LIST</h2>
+      <section class="input">
+        <input type="text" id="input" placeholder="type your task" />
+        <button type="submit" id="submitbtn">ADD</button>
+      </section>
+      <div class="task-container">
+        <div class="task_list">
+          <ul>
+            <li>
+              <span class="text-wrapper">EAT</span>
+              <div class="action-wrapper">
+                <button type="button" class="btn btn-outline-success">
+                  Done
+                </button>
+                <button type="button" class="btn btn-outline-danger">
+                  Delete
+                </button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <script src="to_do.js"></script>
+  </body>
+</html>
